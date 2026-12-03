@@ -1,0 +1,31 @@
+{
+ "title": "Student deal list (local stand-in)",
+ "out": "docs/transcript.md",
+ "steps": [
+  {
+   "heading": "What I might qualify for"
+  },
+  {
+   "say": "I'm a full-time community college student in Oregon with a .edu email, I code a bit, listen to music a lot and take the bus. List the types of student deals worth checking (software, AI tools, music, transport, campus) and what proof each usually needs. Say clearly that you can't check current offers."
+  },
+  {
+   "heading": "Ranked list"
+  },
+  {
+   "say": "Turn it into a claim list table ranked by likely yearly value, with columns: deal type, what to check, proof needed, status (to check)."
+  },
+  {
+   "heading": "Top three"
+  },
+  {
+   "say": "Pick my top three to claim this week and write the steps for each."
+  },
+  {
+   "heading": "Sharing with my club"
+  },
+  {
+   "say": "Make a short version of the list I can share with my coding club, without anything personal about me."
+  }
+ ],
+ "note": "A local chat app on my own Ollama model stands in for the vendor product named in the title. Every prompt, name and dataset here is mine and fictional; the vendor connectors, schedules and live web search are not reproduced, so this is a partial run."
+}
