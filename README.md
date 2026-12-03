@@ -1,0 +1,34 @@
+# Find Student Discounts with AI
+
+> 📚 **NextWork learning project.** This is a practice project I built while working through NextWork's [Find Student Discounts with AI](https://nextwork.ai/projects/60dea08b-8bdb-4824-8bec-e2f3acc8893e) guide. It is part of my **Learning** portfolio and is fully separate from my production projects.
+
+**Category:** Learning › Everyday AI (ChatGPT, Gemini, Grok, n8n)  
+**Status:** 📝 Documented only
+
+## Overview
+
+I haven't built this one yet, so this repo only records what it needs and why it's on hold. Nothing here claims to have been run.
+
+## Summary
+
+Not built yet. This project needs a signed-in ChatGPT account; my personal data, which I can't use or create from this setup.
+
+## Skills & tools
+
+AI research, Verification
+
+## What I built
+
+- This README: what the project covers, what it needs, and why it isn't done yet.
+
+## How to run
+
+Nothing to run yet.
+
+## What isn't done, and why
+
+This portfolio was built on a headless machine, without creating new accounts or signing in to outside services. Claiming discounts needs student verification with my own details.
+
+---
+
+Original project: <https://nextwork.ai/projects/60dea08b-8bdb-4824-8bec-e2f3acc8893e> · Part of my NextWork Learning portfolio ([hub](https://github.com/SFitz911/nextwork-portfolio)).
